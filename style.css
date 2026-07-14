@@ -1,0 +1,39 @@
+.navbar-brand img {
+    width: 80px;
+    border-radius: 40px;
+}
+
+.jk img {
+    height: 700px;
+    width: 100px;
+}
+
+.tu img {
+    border-radius: 30%;
+    margin: 10px 10px;
+}
+
+a {
+    text-decoration: none;
+}
+
+button {
+    border-radius: 10px;
+    background-color: bisque;
+}
+
+button:hover {
+    background-color: blue;
+}
+.bm img{
+    width: 300px;
+    height: 300px;
+}
+.progress{
+    margin: 20px;
+}
+.mn img{
+    width: 100px;
+    border-radius: 100%;
+    margin: 0px 90px;
+}
